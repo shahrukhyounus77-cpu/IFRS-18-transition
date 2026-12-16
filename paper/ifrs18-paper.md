@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Analysis of the move from IAS 1 to IFRS 18 *Presentation and Disclosure in Financial Statements*
-**Status:** Draft v2 (Round 1 revisions)
+**Status:** Draft v3 (Rounds 1–3 revisions; before independent review)
 **Note:** Saher is fictional. Company figures are the supplied FY 2026 figures (year ended 30 June 2026), used as an **illustrative dataset**; figures derived from assumptions are labelled *illustrative*.
 
 ---
@@ -172,7 +172,7 @@ Items are aggregated on shared characteristics, disaggregated where material and
 | Less: financing category (350 + 60) | (410) |
 | **Profit before taxation, unchanged** | **1,510** |
 
-IFRS 18 requires a reconciliation of **each line item** for restated FY27 in the FY28 annual statements [IFRS 18.C3] and for each restated FY27 quarter [IFRS 18.C5]: the side-by-side table in §4.2 is the model; the bridge above summarises it at subtotal level.
+IFRS 18 requires a reconciliation of **each line item** for restated FY27 [IFRS 18.C3] and each restated FY27 quarter [IFRS 18.C5]; §4.2 is the model, and this bridge summarises it.
 
 ### 4.4 EBITDA and the loan covenant
 
@@ -191,6 +191,8 @@ The basis, frozen GAAP (definitions fixed at signing) or floating GAAP (current 
 
 **What this means.** Cash is unchanged, but on a floating basis headroom falls by Rs 180m (about 36%): a 16.5% EBITDA fall, not 23.5%, would breach. On a floating basis the effect first reaches covenant tests in FY28; *assuming* the loan is also tested quarterly (frequency not known), from Q1 FY28. Which basis applies is a contract question, not an IFRS one, so the facility agreement needs legal review.
 
+Both bases exclude the associate share (75) and include the operating vehicle gain (30), scrap (100), WPPF/WWF (70) and exchange loss (25); unlike Adjusted PAT, EBITDA keeps the vehicle gain.
+
 ### 4.5 Investor measures: EBITDA
 
 **Option A: keep legacy EBITDA (Rs 2,145m).** It includes Rs 180m of investing income, is not listed in paragraph 118, and is used in briefings, so it is presumed to be management's view [IFRS 18.119–120] and is an **MPM** [IFRS 18.117]. Saher would disclose it in the MPM note, reconciled to the most directly comparable listed subtotal [IFRS 18.122–123]:
@@ -204,7 +206,7 @@ The basis, frozen GAAP (definitions fixed at signing) or floating GAAP (current 
 | Income tax effect of reconciling items (Rs 180m × 29.8%), *illustrative* | 53.6 |
 | Non-controlling interest effect | Nil (no NCI in the facts supplied) |
 
-**Option B: redefine EBITDA as operating profit before depreciation and amortisation (Rs 1,965m).** With no IAS 36 impairment in Saher's figures, Rs 1,965m equals the subtotal listed in paragraph 118(b) and **is not an MPM** [IFRS 18.118(b)]. Its label must still be faithful [IFRS 18.43], and any future IAS 36 impairment must be added back.
+**Option B: redefine EBITDA as operating profit before depreciation and amortisation (Rs 1,965m).** Saher has no IAS 36 impairment (the Rs 45m inventory write-down is under IAS 2, so stays inside EBITDA), so Rs 1,965m equals the subtotal listed in paragraph 118(b) and **is not an MPM** [IFRS 18.118(b)]. Its label must still be faithful [IFRS 18.43], and any future IAS 36 impairment must be added back.
 
 **Changing the measure.** If Saher changes how an MPM is calculated, adds one or stops using one, it must explain the change and its reasons and restate comparatives unless impracticable [IFRS 18.124]. Switching at first application, with FY27 restated, keeps legacy EBITDA out of the MPM note; switching later from Option A triggers paragraph 124 disclosures.
 
@@ -232,7 +234,7 @@ The tax method must be disclosed [IFRS 18.123]; Saher should use the rate actual
 | Dividends received 40 | Operating | **Investing** | [IAS 7.34A(b)] |
 | Dividends paid 300 | Financing | Financing (unchanged) | [IAS 7.33A] |
 
-Net FY26 effect: operating **+220** (395 − 135 − 40), investing **+175**, financing **−395**; total cash unchanged. The indirect method starts from operating profit (Rs 1,665m) [IAS 7.18(b), 20].
+Net FY26 effect: operating **+220** (395 − 135 − 40), investing **+175**, financing **−395**; total cash unchanged. Cash interest (395 paid, 135 received) differs from the P&L (410, 140); the data supplied does not explain the difference. The indirect method starts from operating profit (Rs 1,665m) [IAS 7.18(b), 20].
 
 **Policy choice.** Without a specified main business activity, Saher has **no remaining choice** [IAS 7.34A–34D]; it should document that and update its policy note.
 
