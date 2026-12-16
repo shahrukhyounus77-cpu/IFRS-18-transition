@@ -13,7 +13,7 @@
 - Profit before tax (Rs 1,510m) and profit (Rs 1,060m) are unchanged, but "operating profit" falls from **Rs 1,845m to Rs 1,665m** (illustrative) as Rs 180m of investment income moves to investing.
 - On a floating-GAAP covenant, interest cover falls from **5.232x to 4.793x** against 4.0x: still compliant, with headroom down from Rs 505m to Rs 325m.
 - Legacy EBITDA and Adjusted PAT are **management-defined performance measures (MPMs)** needing audited disclosure [IFRS 18.117, 123]. EBITDA redefined on IFRS 18 operating profit is not an MPM [IFRS 18.118(b)].
-- **Recommended:** redefine EBITDA (Option B), engage the lender now, and start tagging FY27 data immediately.
+- **Recommended:** redefine EBITDA, engage the lender, and tag FY27 data now.
 
 ---
 
@@ -21,20 +21,20 @@
 
 ### 1.1 Why the IASB issued it
 
-The IASB issued IFRS 18 in April 2024, concluding its Primary Financial Statements project; it calls it the most significant change to the presentation of financial performance since IFRS Accounting Standards were introduced [IFRS Foundation, news release, 9 April 2024]. It responds to investor concerns about inconsistent profit or loss structures and opaque company-defined measures in three areas:
+The IASB issued IFRS 18 in April 2024 because investors reported that the structure of the statement of profit or loss varies between companies, that management's own performance measures are not well explained, and that information is not grouped helpfully [IASB Project Summary, April 2024, p. 2]. It responds in three areas:
 
-1. **Structure of the statement of profit or loss:** defined categories and required subtotals [IFRS 18.47, 69].
+1. **Structure of the statement of profit or loss:** defined categories and required subtotals [IFRS 18.47, 69; IASB Project Summary, pp. 4–5].
 2. **Management-defined performance measures:** disclosure of company-specific measures in the audited notes [IFRS 18.117–125].
 3. **Grouping of information:** principles for aggregation, disaggregation and labelling [IFRS 18.41–43].
 
-The objective of the Standard is to help ensure that financial statements provide relevant information that faithfully represents the entity's assets, liabilities, equity, income and expenses [IFRS 18.1]. IFRS 18 carries forward many IAS 1 requirements unchanged [IFRS Foundation, news release, 9 April 2024].
+The objective of the Standard is to help ensure that financial statements provide relevant information that faithfully represents the entity's assets, liabilities, equity, income and expenses [IFRS 18.1]. IFRS 18 replaces IAS 1; unchanged IAS 1 requirements were transferred to IFRS 18 and other Standards [IASB Project Summary, April 2024, p. 2].
 
 ### 1.2 Effective date and transition
 
 - **Effective date:** annual periods beginning on or after 1 January 2027; early application permitted with disclosure [IFRS 18.C1].
 - **Retrospective application** under IAS 8, without the IAS 8.28(f) quantitative disclosure [IFRS 18.C2].
-- **Annual reconciliation:** for the comparative period immediately preceding first application, the entity reconciles each line item in the statement of profit or loss between the restated IFRS 18 amounts and the amounts previously presented under IAS 1 [IFRS 18.C3].
-- **First-year interim reports:** in the first year, condensed interim statements under IAS 34 must show the headings and required subtotals expected in the annual IFRS 18 statements [IFRS 18.C4], and must give line-by-line reconciliations of the restated comparative interim periods (both the comparative quarter and the comparative year to date) [IFRS 18.C5]. Reconciliations for other periods are optional [IFRS 18.C6].
+- **Annual reconciliation:** each profit or loss line of the immediately preceding comparative period is reconciled from IAS 1 to restated IFRS 18 amounts [IFRS 18.C3].
+- **First-year interim reports:** IAS 34 reports show the IFRS 18 headings and subtotals [IFRS 18.C4] and reconcile restated comparative quarters and year to date [IFRS 18.C5]; other reconciliations are optional [IFRS 18.C6].
 
 ### 1.3 Status in Pakistan
 
@@ -58,7 +58,7 @@ IFRS 19, notified alongside, is limited to unlisted subsidiaries without public 
 | Q1 FY28 | Quarter ended 30 Sep 2027 | **First IAS 34 quarterly report under IFRS 18**, with IFRS 18 headings and subtotals [IFRS 18.C4] and reconciliations for restated Q1 FY27 comparatives [IFRS 18.C5] |
 | Q2 and Q3 FY28 | Quarters ended 31 Dec 2027 and 31 Mar 2028 | Same, with restated Q2 and Q3 FY27 comparatives (quarter and year to date) [IFRS 18.C5] |
 
-Consequences: FY27 is already under way, so its data must be tagged on an IFRS 18 basis now; Q1 FY28 is the first public document in the new format; and MPM disclosures apply to condensed interim reports too [IFRS 18.5]. Early application is permitted [IFRS 18.C1] but not recommended (Section 5).
+FY27 data must therefore be tagged on an IFRS 18 basis now, and MPM disclosures apply to quarterly reports too [IFRS 18.5]. Early application is permitted [IFRS 18.C1] but not recommended (Section 5).
 
 ---
 
@@ -68,8 +68,8 @@ Consequences: FY27 is already under way, so its data must be tagged on an IFRS 1
 
 Every item of income and expense is classified into one of five categories: operating, investing, financing, income taxes and discontinued operations [IFRS 18.47].
 
-- **Investing:** income and expenses from investments in associates, joint ventures and unconsolidated subsidiaries; from cash and cash equivalents; and from other assets that generate a return individually and largely independently of the entity's other resources [IFRS 18.53(a)–(c)].
-- **Financing:** income and expenses from liabilities that arise from raising finance only, and interest expense on other liabilities where interest is identified under other IFRS requirements [IFRS 18.59–61].
+- **Investing:** income and expenses from investments in associates, joint ventures and unconsolidated subsidiaries; from cash and cash equivalents; and from other assets that generate a return individually and largely independently of the entity's other resources [IFRS 18.53(a)–(c); investing category 53–58].
+- **Financing:** income and expenses from liabilities that arise from raising finance only, and interest expense on other liabilities where interest is identified under other IFRS requirements [IFRS 18.59–61; financing category 59–66].
 - **Income taxes:** tax expense or income under IAS 12 [IFRS 18.67].
 - **Operating:** the residual category. Everything not classified elsewhere [IFRS 18.52].
 
@@ -77,7 +77,7 @@ Entities whose main business is investing or customer financing classify some it
 
 ### 3.2 Required subtotals
 
-Three totals and subtotals are required [IFRS 18.69]:
+Three totals and subtotals are required, two of them new [IFRS 18.69; IASB Project Summary, pp. 4–5]:
 
 - **Operating profit or loss:** all income and expenses in the operating category [IFRS 18.70].
 - **Profit or loss before financing and income taxes:** operating profit plus the investing category [IFRS 18.71].
@@ -90,21 +90,21 @@ Saher's current Rs 1,845m, which includes investment income, can no longer be la
 Saher may keep presenting operating expenses by function if that gives the most useful structured summary [IFRS 18.78]. A by-function presenter must:
 
 - present cost of sales separately and describe what each function line contains [IFRS 18.82]; and
-- disclose in a single note the totals of depreciation, amortisation, employee benefits, impairment and inventory write-downs, with the amount included in each operating line item [IFRS 18.83].
+- disclose in a single note the totals of depreciation, amortisation, employee benefits, impairment and inventory write-downs, with the amount included in each operating line item [IFRS 18.83(a)].
 
 For Saher: depreciation 280, amortisation 20, employee benefits 1,150 and write-downs 45 (Rs m). **The split by function line is not in the data supplied.**
 
 ### 3.4 Management-defined performance measures
 
-An MPM is a subtotal of income and expenses that Saher uses in public communications outside the financial statements, that communicates management's view of an aspect of overall performance, and that is not listed in paragraph 118 or otherwise required by IFRS [IFRS 18.117]. A subtotal used in public communications is presumed to represent management's view unless that presumption is rebutted with reasonable and supportable information [IFRS 18.119–120].
+An MPM is a subtotal of income and expenses used in public communications, communicating management's view of overall performance, and not listed in paragraph 118 or required by IFRS [IFRS 18.117]. Publicly used subtotals are presumed to be management's view unless rebutted [IFRS 18.119–120].
 
 Subtotals listed as **not** MPMs include gross profit, and **operating profit before depreciation, amortisation and impairments within the scope of IAS 36** [IFRS 18.118(a)–(b)].
 
-Each MPM needs, in a single note, a description, its calculation, a reconciliation to the most comparable listed subtotal, and the tax and non-controlling interest effect of each reconciling item [IFRS 18.122–123]. Changes must be explained and comparatives restated where practicable [IFRS 18.124–125].
+Each MPM needs, in a single note, a description, its calculation, a reconciliation to the most comparable listed subtotal, and the tax and non-controlling interest effect of each reconciling item [IFRS 18.121–123]. Changes must be explained and comparatives restated where practicable [IFRS 18.124–125].
 
 ### 3.5 Grouping of information
 
-Items are aggregated on shared characteristics and disaggregated where characteristics differ and the information is material, with labels that faithfully represent the items [IFRS 18.41–43]. Saher's "Other income" (Rs 310m) and "Other expenses" (Rs 95m) combine items with different characteristics and different categories, so they must be split.
+Items are aggregated on shared characteristics and disaggregated where characteristics differ and the information is material, with labels that faithfully represent the items [IFRS 18.41–43]. Saher's "Other income" and "Other expenses" mix categories, so must be split.
 
 ### 3.6 Amendments to IAS 7
 
@@ -112,6 +112,7 @@ Items are aggregated on shared characteristics and disaggregated where character
 - **Interest paid** is classified as financing, and **interest and dividends received** as investing [IAS 7.34A(a)–(b)], unless the entity has a specified main business activity [IAS 7.34B–34D].
 - **Dividends paid** are classified as financing [IAS 7.33A].
 - Interest and dividends received and paid remain separately presented [IAS 7.31].
+- These amendments apply when IFRS 18 is applied [IAS 7.64N], i.e. from FY28 for Saher [IFRS 18.C1].
 
 ---
 
@@ -130,10 +131,10 @@ Items are aggregated on shared characteristics and disaggregated where character
 | Gain on disposal of delivery vehicles | 30 | Operating | Vehicles are used with other resources, so not 53(c); residual [IFRS 18.52] |
 | Scrap sales | 100 | Operating | [IFRS 18.52] |
 | WPPF and WWF | (70) | Operating | Residual; no specific category applies [IFRS 18.52] |
-| Exchange loss on foreign supplier payable | (25) | Operating | Same category as the item giving rise to it, a trade payable [IFRS 18.B65] |
-| Share of profit of associate (equity method) | 75 | **Investing** | [IFRS 18.53(a), 55(a)] |
-| Interest on running finance and term loan | (350) | **Financing** | Liabilities from raising finance only [IFRS 18.59(a), 60] |
-| Interest on lease liabilities | (60) | **Financing** | [IFRS 18.59–61] |
+| Exchange loss on foreign supplier payable | (25) | Operating | Same category as the item giving rise to it, a trade payable [IFRS 18.B65; undue cost or effort fallback B68] |
+| Share of profit of associate (equity method) | 75 | **Investing** | Equity-accounted associate [IFRS 18.53(a), 54] |
+| Interest on running finance and term loan | (350) | **Financing** | Liabilities from raising finance only [IFRS 18.59(a), 60(a)] |
+| Interest on lease liabilities | (60) | **Financing** | Other liability; interest identified under IFRS 16 [IFRS 18.59(b), 61(a); IASB Project Summary, p. 5, Figure 1] |
 | Taxation | (450) | Income taxes | [IFRS 18.67] |
 
 ### 4.2 Restated statement of profit or loss (illustrative)
@@ -206,9 +207,11 @@ The basis, frozen GAAP (definitions fixed at signing) or floating GAAP (current 
 | Income tax effect of reconciling items (Rs 180m × 29.8%), *illustrative* | 53.6 |
 | Non-controlling interest effect | Nil (no NCI in the facts supplied) |
 
-**Option B: redefine EBITDA as operating profit before depreciation and amortisation (Rs 1,965m).** Saher's figures include no IAS 36 impairment (inventory write-downs fall under IAS 2), so Rs 1,965m equals the subtotal listed in paragraph 118(b) and **is not an MPM** [IFRS 18.118(b)]. No MPM note is needed for it, but the label must faithfully represent its content [IFRS 18.43]. If an IAS 36 impairment arises in future, it would also need adding back for the measure to stay within 118(b).
+**Option B: redefine EBITDA as operating profit before depreciation and amortisation (Rs 1,965m).** With no IAS 36 impairment in Saher's figures, Rs 1,965m equals the subtotal listed in paragraph 118(b) and **is not an MPM** [IFRS 18.118(b)]. No MPM note is needed for it, but the label must faithfully represent its content [IFRS 18.43]. Any future IAS 36 impairment must also be added back to stay within 118(b).
 
-**Recommendation: Option B.** It aligns investor EBITDA with an IFRS subtotal, removes an audited MPM reconciliation, and avoids two public "EBITDA" figures. The cost is a one-off Rs 180m reduction, explained once with FY27 restated. The covenant definition is a separate, contractual matter.
+**Changing the measure.** If Saher changes how an MPM is calculated, adds one or stops using one, it must explain the change and its reasons and restate comparatives unless impracticable [IFRS 18.124]. Making the switch at first application, with FY27 restated on the new basis, means legacy EBITDA never appears in Saher's MPM note; if Saher instead first discloses legacy EBITDA as an MPM (Option A) and later moves to Option B, paragraph 124 disclosures follow.
+
+**Recommendation: Option B**, from first application. It aligns EBITDA with an IFRS subtotal and removes an audited reconciliation, at the cost of a one-off Rs 180m reduction. The covenant definition remains a contractual matter.
 
 ### 4.6 Investor measures: Adjusted profit after tax
 
@@ -243,7 +246,7 @@ Net effect on FY26 classification: operating cash flow **+220** (395 − 135 −
 In priority order:
 
 1. **Engage the lender now.** Have counsel confirm whether the covenant uses frozen or floating GAAP; if unclear, agree a side letter fixing the EBITDA definition before FY27 is restated.
-2. **Approve the Section 4.1 mapping as policy**, recording that Saher has no specified main business activity [IFRS 18.49–51] and that WPPF/WWF and trade-payable exchange losses are operating [IFRS 18.52, B65].
+2. **Approve the Section 4.1 mapping as policy**, recording that Saher has no specified main business activity [IFRS 18.49–51] and that WPPF/WWF and trade-payable exchange losses are operating [IFRS 18.52, B65, B68].
 3. **Adopt Option B for EBITDA** from FY28 briefings, and keep **Adjusted PAT as a disclosed MPM** with a documented tax method [IFRS 18.123].
 4. **Tag FY27 ledger data now** by category and by nature per function line, to produce the comparative, reconciliations and paragraph 83 note [IFRS 18.C3, C5, 83].
 5. **Build the Q1 FY28 template first**, with headings, subtotals, reconciliations and MPM note [IFRS 18.5, C4, C5].
@@ -254,20 +257,16 @@ In priority order:
 
 ## Reference list
 
-1. IFRS Foundation / IASB. *IFRS 18 Presentation and Disclosure in Financial Statements* (issued April 2024; 2026 issued-standards edition). Paragraphs 1, 5, 41–43, 47–72, 78, 82–83, 117–125, B65, C1–C6. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (para C1 also saved as `source/IFRS18 C1.png`)
-2. IFRS Foundation / IASB. *IAS 7 Statement of Cash Flows*, as amended by IFRS 18 (2026 issued-standards edition). Paragraphs 18(b), 20, 31, 33A, 34A–34D. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
+1. IFRS Foundation / IASB. *IFRS 18 Presentation and Disclosure in Financial Statements* (issued April 2024; 2026 issued-standards edition). Paragraphs 1, 5, 41–43, 47–72, 78, 82–83, 117–125, B65–B68, C1–C6. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (para C1 also saved as `source/IFRS18 C1.png`)
+2. IFRS Foundation / IASB. *IAS 7 Statement of Cash Flows*, as amended by IFRS 18 (2026 issued-standards edition). Paragraphs 18(b), 20, 31, 33A, 34A–34D, 64N. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
 3. IFRS Foundation. *IFRS 18 Presentation and Disclosure in Financial Statements*, standard page. https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements.html
-4. IFRS Foundation. "New IFRS Accounting Standard will aid investor analysis of companies' financial performance", news release, 9 April 2024. https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/
+4. IASB. *Project Summary: IFRS 18 Presentation and Disclosure in Financial Statements*, April 2024, pp. 2, 4–5. https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf (not stored in repo: copyright)
 5. Securities and Exchange Commission of Pakistan. *S.R.O. 2444(I)/2025*, Notification, Islamabad, 12 December 2025 (File No. SMD/PRDD/Comp/(108)/2023), p. 1. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ (saved as `source/SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf`)
 6. The Institute of Chartered Accountants of Pakistan. *Annual Report 2025*, Reports of the Boards, Report of the Accounting Standards Board, pp. 162–163. https://icap.org.pk/publications/financial-reports/
 
 ## Could not verify
 
-1. **Basis for Conclusions paragraphs.** The rationale in Section 1.1 is cited to the IFRS Foundation news release (ref. 4) and IFRS 18.1, not to specific Basis for Conclusions paragraphs, which were not opened.
-2. **IAS 7 transition paragraph.** The paragraph of IAS 7 that sets the effective date of the IFRS 18 consequential amendments was not located. This paper assumes they apply together with IFRS 18.
-3. **Lease interest sub-paragraph.** Classification of lease interest in financing is cited to IFRS 18.59–61. The specific sub-paragraph and application guidance (B-paragraph) were not confirmed.
-4. **IFRS 18.55(a).** It was seen in a summary of the standard's text, not read in full.
-5. **Loan agreement terms.** Frozen versus floating GAAP, and whether finance costs include lease interest, are unknown. Both bases are shown as instructed.
-6. **Tax rate on the vehicle gain and on investment income.** The 29.8% effective rate is illustrative.
-7. **Split of depreciation, amortisation, employee benefits and write-downs by function line.** It is not in the data supplied and is needed for the paragraph 83 note.
-8. **ICAP source file.** The ICAP report extract is not yet saved in the repository `source/` folder.
+1. **IFRS 18 Basis for Conclusions.** Not consulted; the reasons for issue are cited to the IASB Project Summary, p. 2.
+2. **Loan agreement terms.** Frozen versus floating GAAP, and whether finance costs include lease interest, are unknown. Both bases are shown as instructed.
+3. **Tax rate on the vehicle gain and on investment income.** The 29.8% effective rate is illustrative.
+4. **Split of depreciation, amortisation, employee benefits and write-downs by function line.** It is not in the data supplied and is needed for the paragraph 83 note.

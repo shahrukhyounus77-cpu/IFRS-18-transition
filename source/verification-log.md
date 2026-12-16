@@ -19,6 +19,17 @@ Checked by me against primary sources on ifrs.org and the files in `source/`. "V
 | 11 | IAS 7 as amended: indirect method starts from operating profit; dividends paid → financing; interest paid → financing; interest and dividends received → investing; amendments apply when IFRS 18 is applied | IAS 7 (ifrs.org) | 18(b), 20; 33A; 34A(a); 34A(b); 64N | Yes | Corrected: 33A is dividends paid; 34A covers interest paid/received and dividends received. 64N does not state the date itself; the date comes from IFRS 18.C1 |
 | 12 | SECP notified IFRS 18 to replace IAS 1 for annual periods beginning on or after 1 January 2027 | SECP S.R.O. 2444(I)/2025, 12 December 2025 | p. 1 | Yes | File in `source/` |
 | 13 | ICAP ASB recommended adoption from 1 January 2027 after consultations; ICAP Council approved in August 2025 and recommended to SECP | ICAP Annual Report 2025, Report of the Accounting Standards Board | pp. 162–163 | Yes | File in `source/` |
+| 14 | MPM and grouping requirements apply to IAS 34 condensed interim financial statements | IFRS 18 | para 5 | Yes | |
+| 15 | Specified main business activity assessment; classification for entities that invest in associates as a main business activity | IFRS 18 | 49–56 | Yes | 55 applies only to entities investing in associates etc. as a main business activity, so not to Saher. Saher's associate share is cited to 53(a) and 54 |
+| 16 | Financing category: 59(a) liabilities from raising finance only (term loan, running finance) → 60(a); 59(b) other liabilities (lease liabilities) → interest under 61(a) | IFRS 18; Project Summary | 59–64; Project Summary p. 5, Figure 1 | Yes | Lease interest = 59(b) + 61(a); borrowing interest = 59(a) + 60(a) |
+| 17 | Income taxes category | IFRS 18 | 67 | Yes | |
+| 18 | Required totals and subtotals and their content | IFRS 18 | 69–75 | Yes | |
+| 19 | Presentation of operating expenses by nature/function; cost of sales and function-line descriptions | IFRS 18 | 78–82 | Yes | |
+| 20 | Rebuttable presumption that subtotals used in public communications reflect management's view | IFRS 18 | 119–120 | Yes | |
+| 21 | Changes to MPMs: explain change and reasons, restate comparatives unless impracticable | IFRS 18 | 124–125 | Yes | Covered in paper §4.5 (Option B) |
+| 22 | Optional reconciliations for other periods | IFRS 18 | C6 | Yes | |
+| 23 | Interest and dividends received/paid presented separately and classified consistently | IAS 7 | 31 | Yes | |
+| 24 | Exceptions for entities with a specified main business activity | IAS 7 | 34B–34D | Yes | Not applicable to Saher |
 
 ## Not verified
 
@@ -27,6 +38,9 @@ Checked by me against primary sources on ifrs.org and the files in `source/`. "V
 | IFRS 18 Basis for Conclusions | Not consulted. Reasons for issue cited to Project Summary p. 2 instead |
 
 ## Corrections made while checking
+
+- IFRS 18.55(a) does not apply to Saher (para 55 is only for entities investing in associates as a main business activity); associate share cited to 53(a) and 54.
+- Lease interest is a 59(b) liability with interest in financing under 61(a) (Project Summary p. 5, Figure 1); term loan and running finance interest is 59(a) and 60(a).
 
 - B66 contains examples; the undue cost or effort fallback is B68.
 - IAS 7.33A covers dividends paid; IAS 7.34A covers interest paid, interest received and dividends received.
