@@ -43,6 +43,7 @@ Checked by me against primary sources on ifrs.org and the files in `source/`. "V
 | 35 | MPMs relate to the reporting period: public communications about that period identify its MPMs, including interim-only or annual-only measures | IFRS 18 | B120 | Yes (verified by me) | Also row 31 |
 | 36 | If an entity routinely issues its public communications after the financial statements are issued, the communications for the previous period identify the MPMs for the current period | IFRS 18 | B121 | Yes (verified by me) | Also row 31 |
 | 37 | A measure identified under B121 ceases to be an MPM only with evidence that it no longer communicates management's view; the change triggers para 124 disclosures | IFRS 18 | B122 | Yes (verified by me) | Also row 31; links to 124 |
+| 38 | Indirect method adjustments to operating profit: (a) changes in inventories and operating receivables/payables; (b) non-cash items such as depreciation, provisions and unrealised foreign currency gains and losses in the operating category; (c) operating-category income or expenses whose cash effects are investing or financing; (d) operating cash flows, such as income tax, whose income or expenses are not in the operating category | IAS 7 (ifrs.org) | 20(a)–(d) | Yes (verified by me) | Saher: vehicle gain 20(c); income tax paid 20(d); unrealised part of FX loss 20(b) |
 
 ## Not verified
 

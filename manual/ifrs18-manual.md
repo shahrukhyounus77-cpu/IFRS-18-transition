@@ -2,14 +2,14 @@
 
 **For:** Financial Controller, financial reporting accountants, general ledger and ERP team
 **Companion to:** `paper/ifrs18-paper.md` (final). If this manual and the paper differ, the paper governs.
-**Status:** Draft v2 (decisions D1–D6 applied; before Round 1 self-grading)
+**Status:** Draft v4 (Round 2 revisions)
 **Note:** Saher is fictional. All figures are the supplied FY 2026 figures (year ended 30 June 2026), used as an **illustrative worked dataset** for the FY27 restatement. Rs m = Rupees million.
 
 ---
 
 ## How to use this manual
 
-Work through Sections 1 to 6 in order. Section 6.8 records decisions on points the paper left open; Option B steps are marked **(subject to CFO approval)**.
+Work through Sections 1 to 6 in order. Section 6.8 records decisions on points the paper left open; Option B steps are marked **(subject to CFO approval)**. Owners: FC = Financial Controller; RT = reporting team; GL = GL/ERP team; IR = investor relations.
 
 **Assumptions carried from the paper (same labels):**
 
@@ -33,7 +33,6 @@ IFRS 18 applies to annual periods beginning on or after 1 January 2027 [IFRS 18.
 | FY27 | 1 Jul 2026 – 30 Jun 2027 | Reported under IAS 1; **restated as the IFRS 18 comparative** [IFRS 18.C2–C3] |
 | **FY28** | **1 Jul 2027 – 30 Jun 2028** | **First annual IFRS 18 financial statements** [IFRS 18.C1] |
 | Q1 FY28 | Quarter ended 30 Sep 2027 | **First IAS 34 interim report under IFRS 18** [IFRS 18.C4–C5] |
-| Q2, Q3 FY28 | Quarters ended 31 Dec 2027, 31 Mar 2028 | Same interim rules [IFRS 18.C4–C5] |
 
 Early application is permitted [IFRS 18.C1] but not planned (paper §5).
 
@@ -42,19 +41,19 @@ Early application is permitted [IFRS 18.C1] but not planned (paper §5).
 | # | Milestone | Owner | By | Deliverable |
 |---|---|---|---|---|
 | 1 | Approve Section 2 mapping as policy; record no specified main business activity | CFO | Now (Dec 2026) † | Signed policy memo [IFRS 18.49–51] |
-| 2 | Add category and nature tags to the chart of accounts | GL/ERP team | 31 Jan 2027 | Tagged chart of accounts (Section 2.3) |
-| 3 | Back-tag FY27 from 1 Jul 2026, including closed Q1 FY27 (to 30 Sep 2026) and Q2 FY27 (to 31 Dec 2026) | GL/ERP team; Financial Controller | 31 Jan 2027 † (immediately) | Tagged FY27 trial balances by month [IFRS 18.C3, C5] |
-| 4 | Collect the split of depreciation, amortisation, employee benefits and write-downs by function line | Financial Controller | 31 Mar 2027 | Nature-by-function schedule [IFRS 18.83(b)] |
+| 2 | Add category and nature tags to the chart of accounts | GL | 31 Jan 2027 | Tagged chart of accounts (Section 2.3) |
+| 3 | Back-tag FY27 from 1 Jul 2026, including closed Q1 FY27 (to 30 Sep 2026) and Q2 FY27 (to 31 Dec 2026) | GL; FC | Immediately †; complete by 31 Jan 2027 | Tagged FY27 trial balances by month [IFRS 18.C3, C5] |
+| 4 | Collect the split of depreciation, amortisation, employee benefits and write-downs by function line | FC | 31 Mar 2027 | Nature-by-function schedule [IFRS 18.83(b)] |
 | 5 | Confirm covenant basis (frozen or floating GAAP) with counsel and lender | CFO with legal counsel | 31 Mar 2027 † | Counsel memo or side letter |
-| 6 | Build the public-communications register and MPM register | Financial Controller with investor relations | 31 Mar 2027 | Registers (Section 3.5) [IFRS 18.117, B119] |
-| 7 | Obtain applicable statutory rates for the MPM tax effects (D2) | Tax, with Financial Controller | 31 Mar 2027 | Confirmed rates [IFRS 18.123(e), B141(a)] |
-| 8 | Decide EBITDA Option B and use it in the FY27 written briefing materials **(subject to CFO approval)** | CFO with investor relations | Before 30 Jun 2027 † | Decision minute; FY27 materials [IFRS 18.B121] |
-| 9 | Build the Q1 FY28 interim template with restated Q1 FY27 and reconciliations | Reporting team | 30 Jun 2027 † | Template (Section 5) [IFRS 18.5, C4–C5] |
-| 10 | FY27 year-end: close under IAS 1; restate FY27 on IFRS 18 in parallel | Reporting team | FY27 close | Restated FY27 statements and line-item reconciliation [IFRS 18.C2–C3] |
-| 11 | Brief audit committee and external auditor | CFO | Before 30 Sep 2027 † | Briefing pack; auditor walkthrough |
-| 12 | Issue Q1 FY28 interim report | Reporting team | Saher's existing filing date | IFRS 18 interim statements [IFRS 18.C4–C5] |
-| 13 | Issue Q2 and Q3 FY28 interim reports | Reporting team | Existing filing dates | As row 12, with year-to-date reconciliations [IFRS 18.C5] |
-| 14 | FY28 annual close: first IFRS 18 statements, restated FY27, notes, amended IAS 7 cash flows | Reporting team; CFO sign-off | Existing FY28 filing date | Annual statements [IFRS 18.C1–C3; IAS 7.64] |
+| 6 | Build the public-communications register and MPM register | FC with IR | 31 Mar 2027 | Registers (Section 3.5) [IFRS 18.117, B119] |
+| 7 | Obtain applicable statutory rates for the MPM tax effects (D2) | Tax with FC | 31 Mar 2027 | Confirmed rates [IFRS 18.123(e), B141(a)] |
+| 8 | Decide EBITDA Option B and use it in the FY27 written briefing materials **(subject to CFO approval)** | CFO with IR | Before 30 Jun 2027 † | Decision minute; FY27 materials [IFRS 18.B121] |
+| 9 | Build the Q1 FY28 interim template with restated Q1 FY27 and reconciliations | RT | 30 Jun 2027 † | Template (Section 5) [IFRS 18.5, C4–C5] |
+| 10 | FY27 year-end: close under IAS 1; restate FY27 on IFRS 18 in parallel | RT | FY27 close | Restated FY27 statements and line-item reconciliation [IFRS 18.C2–C3] |
+| 11 | Brief audit committee and external auditor | CFO | Before Q1 FY28 † | Briefing pack; auditor walkthrough |
+| 12 | Issue Q1 FY28 interim report | RT | Existing filing date | IFRS 18 interim statements [IFRS 18.C4–C5] |
+| 13 | Issue Q2 and Q3 FY28 interim reports with restated Q2 and Q3 FY27 comparatives | RT | Existing filing dates | As row 12, with year-to-date reconciliations [IFRS 18.C5] |
+| 14 | FY28 annual close: first IFRS 18 statements, restated FY27, notes, amended IAS 7 cash flows | RT; CFO sign-off | Existing FY28 filing date | Annual statements [IFRS 18.C1–C3; IAS 7.64] |
 
 ---
 
@@ -70,15 +69,15 @@ Operating is the residual category [IFRS 18.52].
 | 2 | Cost of sales, incl. inventory write-downs 45 | (14,400) | Operating | → OP; tag write-downs by nature | [IFRS 18.52] |
 | 3 | Distribution costs | (1,350) | Operating | → OP; tag nature | [IFRS 18.52] |
 | 4 | Administrative expenses | (620) | Operating | → OP; tag nature | [IFRS 18.52] |
-| 5 | Profit on bank deposits and T-bills | 140 | **Investing** | → INV, whether cash equivalent or other investment | [IFRS 18.53(b)–(c)] |
+| 5 | Profit on bank deposits and T-bills | 140 | **Investing** | → INV | [IFRS 18.53(b)–(c)] |
 | 6 | Dividends from listed shares | 40 | **Investing** | → INV | [IFRS 18.53(c)] |
 | 7 | Gain on disposal of delivery vehicles | 30 | Operating | → OP (PPE disposal) | [IFRS 18.B60(a)] |
 | 8 | Scrap sales | 100 | Operating | → OP | [IFRS 18.52] |
 | 9 | WPPF and WWF | (70) | Operating | → OP; not income tax (management judgement) | [IFRS 18.52, 67] |
-| 10 | Exchange loss on foreign supplier payable | (25) | Operating | → OP, following the trade payable (rule 6) | [IFRS 18.B65; B67] |
+| 10 | Exchange loss on foreign supplier payable | (25) | Operating | → OP, following the trade payable (rule 6) | [IFRS 18.B65]; B67 only if the terms include financing |
 | 11 | Share of profit of associate (equity method) | 75 | **Investing** | → INV | [IFRS 18.53(a), 54] |
-| 12 | Interest on running finance and term loan | (350) | **Financing** | → FIN-A (liabilities from raising finance only) | [IFRS 18.59(a), 60(a)] |
-| 13 | Interest on lease liabilities | (60) | **Financing** | → FIN-B (other liabilities, identified interest) | [IFRS 18.59(b), 61(a)] |
+| 12 | Interest on running finance and term loan | (350) | **Financing** | → FIN-A | [IFRS 18.59(a), 60(a)] |
+| 13 | Interest on lease liabilities | (60) | **Financing** | → FIN-B | [IFRS 18.59(b), 61(a); IASB Project Summary, p. 5, Figure 1] |
 | 14 | Taxation | (450) | Income taxes | → TAX (IAS 12 only) | [IFRS 18.67] |
 
 ### 2.2 Statement of cash flows (4 items)
@@ -96,10 +95,10 @@ Without a specified main business activity, Saher has no classification choice [
 
 1. **Add two attributes** to every profit or loss account: *Category* (OP, INV, FIN-A, FIN-B, TAX, DISC) and *Nature* (depreciation, amortisation, employee benefits, IAS 36 impairment, inventory write-down, other). The nature tag feeds the paragraph 83 note [IFRS 18.83(a)–(b)].
 2. **One account, one category.** Split today's "Other income" and "Other expenses" accounts into sub-accounts for items 5–10, because they span categories [IFRS 18.41–43].
-3. **Split finance costs** into FIN-A (borrowings, Rs 350m) and FIN-B (leases, Rs 60m) sub-accounts.
+3. **Split finance costs** into FIN-A (borrowings: liabilities from raising finance only, Rs 350m) and FIN-B (leases: identified interest on other liabilities, Rs 60m) sub-accounts.
 4. **Exchange differences** carry the category of the item that gave rise to them [IFRS 18.B65]. Tag FX accounts by source balance (trade payable → OP).
-5. **New accounts.** Test investing [IFRS 18.53–58], then financing [IFRS 18.59–66], then income taxes [IFRS 18.67]; otherwise operating [IFRS 18.52]. The Financial Controller approves every new tag.
-6. **Supplier terms.** Refer extended foreign-supplier credit with a financing element to the Financial Controller; it may span categories [IFRS 18.B67].
+5. **New accounts.** Test investing [IFRS 18.53–58], then financing [IFRS 18.59–66], then income taxes [IFRS 18.67]; otherwise operating [IFRS 18.52]. FC approves every new tag.
+6. **Supplier terms.** Refer extended foreign-supplier credit with a financing element to FC; it may span categories [IFRS 18.B67].
 
 ---
 
@@ -140,7 +139,7 @@ IFRS 18 is applied retrospectively under IAS 8, without the IAS 8.28(f) quantita
 | Taxation | (450) | (450) |
 | **Profit for the year** | **1,060** | **1,060** |
 
-**Disaggregation (D1).** Keep the two combined lines on the face. In a note, disaggregate other operating income into the vehicle gain (30) and scrap (100), and other operating expenses into WPPF/WWF (70) and the exchange loss (25), and document the materiality judgement on file [IFRS 18.41–43].
+**Disaggregation (D1).** Keep the two combined lines on the face; in a note, split them into the vehicle gain (30), scrap (100), WPPF/WWF (70) and exchange loss (25), with the materiality judgement on file [IFRS 18.41–43].
 
 ### 3.3 Line-item reconciliation template [IFRS 18.C3]
 
@@ -153,8 +152,6 @@ IFRS 18 is applied retrospectively under IAS 8, without the IAS 8.28(f) quantita
 | Finance costs | (410) | Finance costs: borrowings (financing) | (350) |
 | | | Finance costs: lease liabilities (financing) | (60) |
 | All other lines | – | Unchanged | – |
-
-**Bridge for review:** IAS 1 operating profit 1,845 − 140 − 40 = IFRS 18 operating profit **1,665**; + investing 255 (140 + 40 + 75) = **1,920**; − financing 410 = PBT **1,510**, unchanged.
 
 ### 3.4 Expenses-by-nature note [IFRS 18.83]
 
@@ -182,7 +179,7 @@ Presenting by function, Saher must disclose in a single note the totals of depre
 
 **Step 3: Test each subtotal.** An MPM is used in public communications, communicates management's view of performance, and is neither listed in paragraph 118 nor required by IFRS [IFRS 18.117]. Subtotals used publicly are presumed to give management's view unless rebutted [IFRS 18.119–120]. Gross profit and operating profit before depreciation, amortisation and IAS 36 impairments are listed, so are not MPMs [IFRS 18.118(a)–(b)].
 
-**Step 4: Link to the period.** Use the communications about the reporting period [IFRS 18.B120]. Because Saher issues its briefing materials *after* the financial statements (A7), the previous period's written materials identify the current period's MPMs [IFRS 18.B121]. A measure drops out only with evidence that it no longer gives management's view; that is a change requiring paragraph 124 disclosures [IFRS 18.B122, 124].
+**Step 4: Link to the period.** Use the communications about the reporting period [IFRS 18.B120]. Because Saher issues its briefing materials *after* the financial statements (A7), the previous period's written materials identify the current period's MPMs [IFRS 18.B121]. For FY28 and Q1 FY28, test all written FY27 investor materials, including the annual results briefing covering Q4 (D7). A measure drops out only with evidence that it no longer gives management's view; that is a change requiring paragraph 124 disclosures [IFRS 18.B122, 124].
 
 **Step 5: Prepare the single MPM note.** State that MPMs give management's view and may not be comparable with other entities' measures [IFRS 18.122]. For each MPM give: what it conveys and why it is useful; how it is calculated; a reconciliation to the most comparable listed subtotal; the tax and NCI effect of each reconciling item; and how the tax effect was determined [IFRS 18.123(a)–(e), B141].
 
@@ -222,7 +219,7 @@ Presenting by function, Saher must disclose in a single note the totals of depre
 
 **Action:** use Option B in the FY27 written briefing materials **(subject to CFO approval)**.
 
-**Tax method (D2).** MPM tax effects will use the applicable statutory rates once Tax confirms them [IFRS 18.123(e), B141(a)]. Until then the 29.8% effective rate (450 ÷ 1,510) is used, labelled *illustrative*; it is closer to a pro rata allocation [IFRS 18.B141(b)] than to statutory rates [IFRS 18.B141(a)].
+**Tax method (D2).** Use applicable statutory rates once Tax confirms them [IFRS 18.123(e), B141(a)]. Meanwhile the 29.8% effective rate (450 ÷ 1,510) is used, labelled *illustrative*; it is closer to a pro rata approach [IFRS 18.B141(b)] than to (a).
 
 ### 3.6 Covenant recalculation (illustrative, A5)
 
@@ -240,12 +237,22 @@ Presenting by function, Saher must disclose in a single note the totals of depre
 The amendments apply when IFRS 18 is applied [IAS 7.64], so from FY28, with FY27 restated as the comparative [IFRS 18.C1–C2].
 
 **Step 1.** Start the indirect method from **operating profit, Rs 1,665m**, not profit before tax [IAS 7.18(b), 20].
-**Step 2.** Adjust for non-cash items and working capital changes within operating profit from the ledger.
-**Step 3.** Move interest paid (395) to financing [IAS 7.34A(a)].
-**Step 4.** Move interest received (135) and dividends received (40) to investing [IAS 7.34A(b)].
-**Step 5.** Keep dividends paid (300) in financing [IAS 7.33A].
-**Step 6.** Present interest and dividends received and paid separately and classify them consistently each period [IAS 7.31].
-**Step 7.** Confirm the net change in cash is unchanged.
+**Step 2.** Complete the template below. Investment income, the associate share and finance costs sit below operating profit, so no adjustment is needed for them.
+
+| Rs m (FY26 illustrative; ▢ = from ledger) | |
+|---|---:|
+| Operating profit [IAS 7.18(b), 20] | 1,665 |
+| Add: depreciation and amortisation (280 + 20) [IAS 7.20(b)] | 300 |
+| Less: gain on disposal of delivery vehicles (proceeds are investing) [IAS 7.20(c)] | (30) |
+| Add: unrealised part of the Rs 25m exchange loss, to be confirmed from the ledger [IAS 7.20(b)] | ▢ |
+| Other non-cash items in operating profit [IAS 7.20(b)] | ▢ |
+| Changes in inventories and operating receivables and payables [IAS 7.20(a)] | ▢ |
+| Less: income tax paid (operating outflow) [IAS 7.20(d)] | ▢ |
+| **Net cash from operating activities** | ▢ |
+
+**Step 3.** Move interest paid (395) to financing [IAS 7.34A(a)] and interest received (135) and dividends received (40) to investing [IAS 7.34A(b)]; keep dividends paid (300) in financing [IAS 7.33A].
+**Step 4.** Present interest and dividends received and paid separately and classify them consistently each period [IAS 7.31].
+**Step 5.** Confirm the net change in cash is unchanged.
 
 | Rs m (FY26 illustrative) | Operating | Investing | Financing |
 |---|---:|---:|---:|
@@ -254,8 +261,8 @@ The amendments apply when IFRS 18 is applied [IAS 7.64], so from FY28, with FY27
 | Dividends received 40 | (40) | +40 | – |
 | **Net change** | **+220** | **+175** | **(395)** |
 
-**Step 8.** Note the difference between cash interest (395 paid, 135 received) and the profit or loss amounts (410, 140). It is left unexplained (D6) and listed in Could not verify.
-**Step 9.** Update the accounting policy note: Saher has no remaining classification choice [IAS 7.34A–34D].
+**Step 6.** Record the difference between cash interest (395 paid, 135 received) and the P&L amounts (410, 140) as unexplained (D6).
+**Step 7.** Update the accounting policy note: Saher has no remaining classification choice [IAS 7.34A–34D].
 
 ---
 
@@ -273,13 +280,9 @@ The amendments apply when IFRS 18 is applied [IAS 7.64], so from FY28, with FY27
 
 Use the Section 3.3 template for each period. Saher will not give the optional reconciliations [IFRS 18.C6] (D3).
 
-**Step 3: Grouping.** Apply the aggregation and disaggregation principles to the condensed statements and notes [IFRS 18.5, 41–45]. Only paragraphs 41–45 and 117–125 apply to condensed interim statements, so the paragraph 83 note is not required quarterly [IFRS 18.5] (D5).
+**Step 3: Grouping.** Apply the aggregation and disaggregation principles to the condensed statements and notes [IFRS 18.5, 41–43]. Only paragraphs 41–45 and 117–125 apply to condensed interim statements, so the paragraph 83 note is not required quarterly [IFRS 18.5] (D5).
 
-**Step 4: Interim MPM test.** Each quarter [IFRS 18.5]:
-- (a) Update the public-communications register for written materials about that quarter only [IFRS 18.B119–B120]. An annual-only measure is not an interim MPM, and vice versa [IFRS 18.B120].
-- (b) Because briefing materials are issued after the interim report (A7), use the previous period's written materials to identify this quarter's MPMs [IFRS 18.B121].
-- (c) Drop a measure only with documented evidence, and give the paragraph 124 disclosures [IFRS 18.B122, 124].
-- (d) Include the single MPM note (Section 3.5) if any MPM is identified [IFRS 18.5, 122–123].
+**Step 4: Interim MPM test.** Each quarter, repeat Section 3.5 steps 1–6 for written materials about that quarter [IFRS 18.5, B119–B120]. An annual-only measure is not an interim MPM, and vice versa [IFRS 18.B120]. Identify the quarter's MPMs from the previous period's written materials (A7) [IFRS 18.B121]; for Q1 FY28, apply D7. Drop a measure only with evidence and paragraph 124 disclosures [IFRS 18.B122, 124].
 
 **Step 5: Cash flows.** Apply Section 4 in each FY28 interim cash flow statement [IAS 7.64] (Could not verify 10).
 
@@ -287,7 +290,7 @@ Use the Section 3.3 template for each period. Saher will not give the optional r
 
 ## 6. Transition readiness and close checklist
 
-Tick only with evidence on file. FC = Financial Controller; RT = reporting team; GL = GL/ERP team.
+Tick only with evidence on file.
 
 ### 6.1 ERP and chart of accounts
 - [ ] Category and Nature attributes added to every P&L account (GL)
@@ -310,21 +313,20 @@ Tick only with evidence on file. FC = Financial Controller; RT = reporting team;
 ### 6.4 MPM controls
 - [ ] Register lists only **written** public communications; oral, transcripts and social media excluded [IFRS 18.B119] (FC)
 - [ ] Confidential small-group presentations excluded [IFRIC Update, November 2026] (FC)
-- [ ] Previous period's written materials used to identify MPMs (A7) [IFRS 18.B121] (FC)
+- [ ] All FY27 written materials tested for FY28 and Q1 FY28 MPMs (A7, D7) [IFRS 18.B121] (FC)
 - [ ] Every subtotal tested against paragraphs 117–118 (FC)
 - [ ] Single MPM note complete, with 123(a)–(e) items for each MPM (RT)
 - [ ] Statutory rates confirmed by Tax and applied [IFRS 18.B141(a)] (FC)
 - [ ] Any change or drop-out evidenced and disclosed [IFRS 18.B122, 124–125] (FC)
-- [ ] Option B minuted and used in FY27 written briefing materials **(subject to CFO approval)**; if not, legacy EBITDA is in the FY28 MPM note with B122 evidence and para 124 disclosures [IFRS 18.B121–B122, 124] (FC)
+- [ ] Option B used in FY27 written briefing materials **(subject to CFO approval)**; otherwise legacy EBITDA treated as an FY28 MPM [IFRS 18.B121–B122, 124] (CFO, FC)
 
 ### 6.5 Cash flows
 - [ ] Indirect method starts from operating profit [IAS 7.18(b), 20] (RT)
-- [ ] Interest and dividends reclassified [IAS 7.33A, 34A] (RT)
+- [ ] Interest and dividends reclassified [IAS 7.33A, 34A]; IAS 7.20(a)–(d) adjustments done; FX split confirmed (RT)
 - [ ] Cash versus P&L interest difference noted as unexplained (D6) (RT)
 
 ### 6.6 Interim reporting
 - [ ] Q1 FY28 template has IFRS 18 headings and subtotals [IFRS 18.C4] (RT)
-- [ ] Comparative quarter and year-to-date reconciliations [IFRS 18.C5] (RT)
 - [ ] Quarterly MPM test performed [IFRS 18.5, B120–B122] (FC)
 
 ### 6.7 Audit readiness and sign-off
@@ -344,6 +346,7 @@ Tick only with evidence on file. FC = Financial Controller; RT = reporting team;
 | D4 | Briefing materials assumed issued after the financial statements (A7) | [IFRS 18.B121] |
 | D5 | Paragraph 83 note not given quarterly | [IFRS 18.5] |
 | D6 | Cash versus P&L interest difference left unexplained | Could not verify 12 |
+| D7 | For FY28 and Q1 FY28, test all written investor materials issued for FY27, incl. the annual results briefing covering Q4 (management judgement) | [IFRS 18.B121] |
 
 ---
 
@@ -354,7 +357,6 @@ Tick only with evidence on file. FC = Financial Controller; RT = reporting team;
 | Operating category | Residual category: income and expenses not classified elsewhere | [IFRS 18.52] |
 | Investing category | Income and expenses from associates, joint ventures, unconsolidated subsidiaries, cash and cash equivalents, and assets generating a return individually and largely independently | [IFRS 18.53–58] |
 | Financing category | Income and expenses from liabilities from raising finance only, and identified interest on other liabilities | [IFRS 18.59–66] |
-| Income taxes category | Tax expense or income within IAS 12 | [IFRS 18.67] |
 | Specified main business activity | Investing in assets, or providing financing to customers, as a main business activity; Saher has neither | [IFRS 18.49(a)–(b)] |
 | Operating profit or loss | Required subtotal of the operating category | [IFRS 18.69–70] |
 | Profit before financing and income taxes | Required subtotal: operating plus investing | [IFRS 18.69, 71] |
@@ -362,7 +364,6 @@ Tick only with evidence on file. FC = Financial Controller; RT = reporting team;
 | Public communications | Written communications such as investor presentations and press releases; not oral communications, transcripts or social media posts | [IFRS 18.B119] |
 | Expenses by function | Grouping expenses by activity (e.g. cost of sales); nature disclosed in the notes | [IFRS 18.78, 82–83] |
 | Aggregation and disaggregation | Grouping items with shared characteristics and separating material items that differ | [IFRS 18.41–43] |
-| Restated comparative | FY27 amounts presented on the IFRS 18 basis in FY28 | [IFRS 18.C2–C3] |
 | Interest paid / received (amended IAS 7) | Paid: financing; received: investing, absent a specified main business activity | [IAS 7.34A(a)–(b)] |
 
 ---
@@ -374,7 +375,8 @@ Tick only with evidence on file. FC = Financial Controller; RT = reporting team;
 3. Securities and Exchange Commission of Pakistan. *S.R.O. 2444(I)/2025*, Notification, Islamabad, 12 December 2025 (File No. SMD/PRDD/Comp/(108)/2023), p. 1. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ (saved as `source/SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf`)
 4. The Institute of Chartered Accountants of Pakistan. *Annual Report 2025*, Reports of the Boards, Report of the Accounting Standards Board, pp. 162–163. https://icap.org.pk/publications/financial-reports/ (saved as `source/Reports-of-the-Boards-2025.pdf`)
 5. IFRS Interpretations Committee. *IFRIC Update, November 2026*, agenda decision "Management-defined Performance Measures—Public Communications (IFRS 18)". https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/
-6. Saher Distributors Limited (fictional). *IFRS 18 Transition: What Changes for Saher Distributors Limited*, final paper, `paper/ifrs18-paper.md`.
+6. IASB. *Project Summary: IFRS 18 Presentation and Disclosure in Financial Statements*, April 2024, p. 5, Figure 1. https://www.ifrs.org/content/dam/ifrs/project/primary-financial-statements/ifrs-standard/projectsummary-ifrs18-april2024.pdf (not stored in repo: copyright)
+7. Saher Distributors Limited (fictional). *IFRS 18 Transition: What Changes for Saher Distributors Limited*, final paper, `paper/ifrs18-paper.md`.
 
 ## Could not verify
 
@@ -390,3 +392,4 @@ Tick only with evidence on file. FC = Financial Controller; RT = reporting team;
 10. **Interim cash flows.** Applying amended IAS 7 in FY28 interim cash flow statements is our reading of IAS 7.64 with IFRS 18.C1; no separate interim transition paragraph was checked.
 11. **Filing deadlines.** Statutory interim and annual filing dates were not checked; the timetable uses Saher's existing dates.
 12. **Cash versus P&L interest.** The difference (395 vs 410; 135 vs 140) is unexplained (D6).
+13. **Exchange loss split.** The realised and unrealised parts of the Rs 25m exchange loss are not in the data; to be confirmed from the ledger for the IAS 7.20(b) adjustment.
