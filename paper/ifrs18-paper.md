@@ -68,8 +68,8 @@ FY27 data must therefore be tagged on an IFRS 18 basis now, and MPM disclosures 
 
 Income and expenses are classified into five categories: operating, investing, financing, income taxes and discontinued operations [IFRS 18.47].
 
-- **Investing:** associates, joint ventures and unconsolidated subsidiaries; cash and cash equivalents; and assets generating a return individually and largely independently [IFRS 18.53(a)–(c); 53–58].
-- **Financing:** liabilities from raising finance only, and identified interest on other liabilities [IFRS 18.59–61; 59–66].
+- **Investing:** associates, joint ventures and unconsolidated subsidiaries; cash and cash equivalents; and assets generating a return individually and largely independently [IFRS 18.53–58].
+- **Financing:** liabilities from raising finance only, and identified interest on other liabilities [IFRS 18.59–66].
 - **Income taxes:** IAS 12 tax [IFRS 18.67].
 - **Operating:** the residual [IFRS 18.52].
 
@@ -123,7 +123,7 @@ Items are aggregated on shared characteristics, disaggregated where material and
 | Cost of sales, incl. inventory write-downs 45 | (14,400) | Operating | [IFRS 18.52] |
 | Distribution costs | (1,350) | Operating | [IFRS 18.52] |
 | Administrative expenses | (620) | Operating | [IFRS 18.52] |
-| Profit on bank deposits and T-bills | 140 | **Investing** | Cash and cash equivalents or independent return assets [IFRS 18.53(b)–(c)] |
+| Profit on bank deposits and T-bills | 140 | **Investing** | Investing whether the T-bills are cash equivalents or other investments [IFRS 18.53(b)–(c)] |
 | Dividends from listed shares | 40 | **Investing** | Independent return assets [IFRS 18.53(c)] |
 | Gain on disposal of delivery vehicles | 30 | Operating | Vehicles are used with other resources, so not 53(c); residual [IFRS 18.52] |
 | Scrap sales | 100 | Operating | [IFRS 18.52] |
@@ -152,7 +152,8 @@ Items are aggregated on shared characteristics, disaggregated where material and
 | Dividend income | – | 40 |
 | Share of profit of associate | 75 | 75 |
 | **Profit before financing and income taxes** | – | **1,920** |
-| Finance costs: borrowings | (410) | (350) |
+| Finance costs (borrowings and leases) | (410) | – |
+| Finance costs: borrowings | – | (350) |
 | Finance costs: lease liabilities | – | (60) |
 | **Profit before taxation** | **1,510** | **1,510** |
 | Taxation | (450) | (450) |
@@ -188,7 +189,7 @@ The basis, frozen GAAP (definitions fixed at signing) or floating GAAP (current 
 | Minimum EBITDA required at 4.0x × 410 | 1,640 | 1,640 |
 | **Headroom (EBITDA)** | **505 (23.5% of EBITDA)** | **325 (16.5% of EBITDA)** |
 
-**What this means.** Cash is unchanged, but on a floating basis headroom falls by Rs 180m (about 36%): a 16.5% EBITDA fall, not 23.5%, would breach. On a floating basis the effect first reaches covenant tests in FY28, including any quarterly tests from Q1 FY28. Which basis applies is a contract question, not an IFRS one, so the facility agreement needs legal review.
+**What this means.** Cash is unchanged, but on a floating basis headroom falls by Rs 180m (about 36%): a 16.5% EBITDA fall, not 23.5%, would breach. On a floating basis the effect first reaches covenant tests in FY28; *assuming* the loan is also tested quarterly (frequency not known), from Q1 FY28. Which basis applies is a contract question, not an IFRS one, so the facility agreement needs legal review.
 
 ### 4.5 Investor measures: EBITDA
 
@@ -239,15 +240,15 @@ Net FY26 effect: operating **+220** (395 − 135 − 40), investing **+175**, fi
 
 ## 5. Recommendations to the CFO
 
-In priority order, with suggested timing:
+In priority order. Timings and owners in brackets are **proposed for the CFO to confirm**, not deadlines set by any standard or regulator.
 
-1. **Engage the lender (Q3 FY27, by March 2027).** Have counsel confirm whether the covenant uses frozen or floating GAAP; if unclear, agree a side letter fixing the EBITDA definition before FY27 is restated.
-2. **Approve the §4.1 mapping as policy (now)**, recording that Saher has no specified main business activity [IFRS 18.49–51] and that WPPF/WWF and trade-payable exchange losses are operating [IFRS 18.52, B65, B68].
-3. **Adopt Option B for EBITDA** from FY28 briefings (decide before FY27 year end), and keep **Adjusted PAT as a disclosed MPM** with a documented tax method [IFRS 18.123].
-4. **Tag FY27 ledger data (immediately)** by category and by nature per function line, to produce the comparative, reconciliations and paragraph 83 note [IFRS 18.C3, C5, 83].
-5. **Build the Q1 FY28 template (by June 2027)**, with headings, subtotals, reconciliations and MPM note [IFRS 18.5, C4, C5].
+1. **Engage the lender (CFO with legal counsel; Q3 FY27, by March 2027).** Have counsel confirm whether the covenant uses frozen or floating GAAP; if unclear, agree a side letter fixing the EBITDA definition before FY27 is restated.
+2. **Approve the §4.1 mapping as policy (CFO; now)**, recording that Saher has no specified main business activity [IFRS 18.49–51] and that WPPF/WWF and trade-payable exchange losses are operating [IFRS 18.52, B65, B68].
+3. **Adopt Option B for EBITDA** from FY28 briefings (CFO and investor relations; decide before FY27 year end), and keep **Adjusted PAT as a disclosed MPM** with a documented tax method [IFRS 18.123].
+4. **Tag FY27 ledger data (financial controller; immediately)** by category and by nature per function line, to produce the comparative, reconciliations and paragraph 83 note [IFRS 18.C3, C5, 83(a)].
+5. **Build the Q1 FY28 template (financial reporting team; by June 2027)**, with headings, subtotals, reconciliations and MPM note [IFRS 18.5, C4, C5].
 6. **Do not early adopt** [IFRS 18.C1]: it compresses the timetable for no lender or investor benefit.
-7. **Brief the audit committee and external auditor** on the mapping, MPM note and covenant analysis before Q1 FY28.
+7. **Brief the audit committee and external auditor (CFO)** on the mapping, MPM note and covenant analysis before Q1 FY28.
 
 ---
 
@@ -262,6 +263,6 @@ In priority order, with suggested timing:
 ## Could not verify
 
 1. **IFRS 18 Basis for Conclusions.** Not consulted; the reasons for issue are cited to the IASB Project Summary, p. 2.
-2. **Loan agreement terms.** Frozen versus floating GAAP, and whether finance costs include lease interest, are unknown. Both bases are shown as instructed.
+2. **Loan agreement terms.** Frozen versus floating GAAP, whether finance costs include lease interest, and how often the covenant is tested (annual or quarterly) are unknown. Both bases are shown as instructed; quarterly testing is an assumption.
 3. **Tax rate on the vehicle gain and on investment income.** The 29.8% effective rate is illustrative.
 4. **Split of depreciation, amortisation, employee benefits and write-downs by function line.** It is not in the data supplied and is needed for the paragraph 83 note.
