@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Analysis of the move from IAS 1 to IFRS 18 *Presentation and Disclosure in Financial Statements*
-**Status:** Draft v3 (Rounds 1–3 revisions; before independent review)
+**Status:** Final (after Rounds 1–3 and independent ChatGPT review)
 **Note:** Saher is fictional. Company figures are the supplied FY 2026 figures (year ended 30 June 2026), used as an **illustrative dataset**; figures derived from assumptions are labelled *illustrative*.
 
 ---
