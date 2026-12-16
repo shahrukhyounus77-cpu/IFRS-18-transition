@@ -38,7 +38,7 @@ Checked by me against primary sources on ifrs.org and the files in `source/`. "V
 | 30 | Transactions not only raising finance (e.g. purchases on extended credit) may give rise to items in more than one category; FX judgement | IFRS 18 | B67 | Verified by Claude | Applies only if supplier terms include financing |
 | 31 | MPMs relate to the reporting period: interim-only/annual-only measures; previous-period communications | IFRS 18 | B120–B122 | Verified by Claude | |
 | 32 | Tax effect of MPM reconciling items: statutory rate, pro rata allocation, or other more appropriate method | IFRS 18 | B141 | Verified by Claude | |
-| 33 | Confidential presentations to a small number of identifiable investors are not public communications | IFRIC Update November 2026, agenda decision (final after December 2026 addendum) | MPMs—Public Communications | Verified by Claude | Saher's briefings treated as public (my decision) |
+| 33 | Confidential presentations to a small number of identifiable investors are not public communications | IFRIC Update November 2026, agenda decision (final after December 2026 addendum) | MPMs—Public Communications | Yes (verified by me) | Saher's briefings treated as public (my decision) |
 
 ## Not verified
 
