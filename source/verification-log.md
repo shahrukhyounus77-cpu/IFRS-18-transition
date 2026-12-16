@@ -39,6 +39,10 @@ Checked by me against primary sources on ifrs.org and the files in `source/`. "V
 | 31 | MPMs relate to the reporting period: interim-only/annual-only measures; previous-period communications | IFRS 18 | B120–B122 | Verified by Claude | |
 | 32 | Tax effect of MPM reconciling items: statutory rate, pro rata allocation, or other more appropriate method | IFRS 18 | B141 | Verified by Claude | |
 | 33 | Confidential presentations to a small number of identifiable investors are not public communications | IFRIC Update November 2026, agenda decision (final after December 2026 addendum) | MPMs—Public Communications | Yes (verified by me) | Saher's briefings treated as public (my decision) |
+| 34 | Public communications include written communications such as investor presentations and press releases; exclude oral communications, transcripts of oral communications and social media posts | IFRS 18 | B119 | Yes (verified by me) | Saher: EBITDA/Adjusted PAT are MPMs only if they appear in written briefing materials |
+| 35 | MPMs relate to the reporting period: public communications about that period identify its MPMs, including interim-only or annual-only measures | IFRS 18 | B120 | Yes (verified by me) | Also row 31 |
+| 36 | If an entity routinely issues its public communications after the financial statements are issued, the communications for the previous period identify the MPMs for the current period | IFRS 18 | B121 | Yes (verified by me) | Also row 31 |
+| 37 | A measure identified under B121 ceases to be an MPM only with evidence that it no longer communicates management's view; the change triggers para 124 disclosures | IFRS 18 | B122 | Yes (verified by me) | Also row 31; links to 124 |
 
 ## Not verified
 
