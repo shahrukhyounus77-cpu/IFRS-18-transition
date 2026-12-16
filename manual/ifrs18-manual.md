@@ -2,7 +2,7 @@
 
 **For:** Financial Controller, reporting accountants, GL/ERP team
 **Companion to:** `paper/ifrs18-paper.md` (final). If this manual and the paper differ, the paper governs.
-**Status:** Draft v5 (after independent ChatGPT review)
+**Status:** Final (after Rounds 1–2 and independent ChatGPT review)
 **Note:** Saher is fictional. All figures are the supplied FY 2026 figures (year ended 30 June 2026), used as an **illustrative worked dataset**; FY27 and FY28 work uses actual ledger figures. Rs m = Rupees million.
 
 ---
