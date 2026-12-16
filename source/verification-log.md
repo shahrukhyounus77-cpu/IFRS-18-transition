@@ -14,9 +14,9 @@ Checked by me against primary sources on ifrs.org and the files in `source/`. "V
 | 6 | FX differences classified in the same category as the item that gave rise to them | IFRS 18 | B65; example B66(a); undue cost or effort fallback B68 | Yes | Corrected: B66 gives examples; the fallback is B68 |
 | 7 | MPM definition; subtotals that are not MPMs; MPM disclosures | IFRS 18 | 117; 118 incl. 118(b) operating profit before depreciation, amortisation and IAS 36 impairments; disclosures 121–125 | Yes | |
 | 8 | Aggregation and disaggregation principles | IFRS 18 | 41–43 | Yes | |
-| 9 | When expenses are presented by function, disclose depreciation, amortisation, employee benefits, impairments and inventory write-downs in a single note | IFRS 18 | 83(a) | Yes | |
+| 9 | When expenses are presented by function, disclose in a single note the totals of depreciation, amortisation, employee benefits, impairments and inventory write-downs (83(a)); the amount in each operating line item and other line items affected (83(b)) | IFRS 18 | 83(a)–(b) | Yes (83(a)); 83(b) verified by Claude | Corrected: per-line split is 83(b), not 83(a) |
 | 10 | Transition: retrospective application; first-year reconciliation of comparative P&L line items; IAS 34 interim headings and subtotals (paras 69–74); interim reconciliations | IFRS 18 | C2; C3; C4; C5 | Yes | |
-| 11 | IAS 7 as amended: indirect method starts from operating profit; dividends paid → financing; interest paid → financing; interest and dividends received → investing; amendments apply when IFRS 18 is applied | IAS 7 (ifrs.org) | 18(b), 20; 33A; 34A(a); 34A(b); 64N | Yes | Corrected: 33A is dividends paid; 34A covers interest paid/received and dividends received. 64N does not state the date itself; the date comes from IFRS 18.C1 |
+| 11 | IAS 7 as amended: indirect method starts from operating profit; dividends paid → financing; interest paid → financing; interest and dividends received → investing; amendments apply when IFRS 18 is applied | IAS 7 (ifrs.org) | 18(b), 20; 33A; 34A(a); 34A(b); 64 | Yes | Corrected: 33A is dividends paid; 34A covers interest paid/received and dividends received. Para 64 lists amended paras (6, 10, 12, 14, 16–18, 20, 31, 32, 35, 46, 47), adds 33A and 34A–34D, deletes 33 and 34; it does not state the date itself (date from IFRS 18.C1). Was 64N; see corrections |
 | 12 | SECP notified IFRS 18 to replace IAS 1 for annual periods beginning on or after 1 January 2027 | SECP S.R.O. 2444(I)/2025, 12 December 2025 | p. 1 | Yes | File in `source/` |
 | 13 | ICAP ASB recommended adoption from 1 January 2027 after consultations; ICAP Council approved in August 2025 and recommended to SECP | ICAP Annual Report 2025, Report of the Accounting Standards Board | pp. 162–163 | Yes | File in `source/` |
 | 14 | MPM and grouping requirements apply to IAS 34 condensed interim financial statements | IFRS 18 | para 5 | Yes | |
@@ -30,14 +30,27 @@ Checked by me against primary sources on ifrs.org and the files in `source/`. "V
 | 22 | Optional reconciliations for other periods | IFRS 18 | C6 | Yes | |
 | 23 | Interest and dividends received/paid presented separately and classified consistently | IAS 7 | 31 | Yes | |
 | 24 | Exceptions for entities with a specified main business activity | IAS 7 | 34B–34D | Yes | Not applicable to Saher |
+| 25 | IFRS 18 supersedes IAS 1 | IFRS 18 | C8 | Verified by Claude | |
+| 26 | Specified main business activity: (a) investing in assets; (b) providing financing to customers | IFRS 18 | 49(a)–(b) | Verified by Claude | Saher: neither (my decision; customer credit is ordinary trade credit) |
+| 27 | MPM note states MPMs give management's view and may not be comparable with other entities' measures | IFRS 18 | 122 | Verified by Claude | |
+| 28 | For each MPM: (a) what it conveys and why useful; (b) calculation; (c) reconciliation; (d) tax and NCI effect per reconciling item; (e) how tax effect determined | IFRS 18 | 123(a)–(e) | Verified by Claude | |
+| 29 | Gains/losses on disposal of PPE classified in operating | IFRS 18 | B60(a) | Verified by Claude | Vehicle gain 30 |
+| 30 | Transactions not only raising finance (e.g. purchases on extended credit) may give rise to items in more than one category; FX judgement | IFRS 18 | B67 | Verified by Claude | Applies only if supplier terms include financing |
+| 31 | MPMs relate to the reporting period: interim-only/annual-only measures; previous-period communications | IFRS 18 | B120–B122 | Verified by Claude | |
+| 32 | Tax effect of MPM reconciling items: statutory rate, pro rata allocation, or other more appropriate method | IFRS 18 | B141 | Verified by Claude | |
+| 33 | Confidential presentations to a small number of identifiable investors are not public communications | IFRIC Update November 2026, agenda decision (final after December 2026 addendum) | MPMs—Public Communications | Verified by Claude | Saher's briefings treated as public (my decision) |
 
 ## Not verified
 
 | Item | Status |
 |---|---|
 | IFRS 18 Basis for Conclusions | Not consulted. Reasons for issue cited to Project Summary p. 2 instead |
+| ICAP IAS 12 Application Guidance (May 2024), E2, p. 9 | Mentions WWF/WPPF as levies under their own statutes but does not classify them; not used as support, listed in Could not verify only |
 
 ## Corrections made while checking
+
+- 64N was from a different version of IAS 7; the current ifrs.org text is para 64. Caught on recheck after the ChatGPT review.
+- IFRS 18.83: the per-line-item split is 83(b), not 83(a).
 
 - IFRS 18.55(a) does not apply to Saher (para 55 is only for entities investing in associates as a main business activity); associate share cited to 53(a) and 54.
 - Lease interest is a 59(b) liability with interest in financing under 61(a) (Project Summary p. 5, Figure 1); term loan and running finance interest is 59(a) and 60(a).
